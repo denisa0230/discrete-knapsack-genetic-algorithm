@@ -57,7 +57,7 @@ int main()
     srand(time(NULL));
 
     int numItems, capacity;
-    std::vector<int> weights(numItems), values(numItems);
+    std::vector<int> weights, values;
     int populationSize, generations;
     double mutationRate, crossoverRate, reproductionRate;
     timespec start, end;
