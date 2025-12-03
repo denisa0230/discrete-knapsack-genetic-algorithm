@@ -1,8 +1,8 @@
 #include "genetic_algorithm.h"
 
-// Global best chromosome
-Chromosome bestChromosome;
-extern unsigned int seed[NUM_THREADS];
+extern Chromosome bestChromosome;
+extern int num_threads;
+extern unsigned int* seed;
 
 // Calculate fitness of a chromosome
 int calculateFitness(const Chromosome& c,

@@ -8,8 +8,6 @@
 #include <algorithm>
 #include <omp.h>
 
-#define NUM_THREADS 4
-
 // Chromosome representation
 struct Chromosome {
     std::vector<int> genes;

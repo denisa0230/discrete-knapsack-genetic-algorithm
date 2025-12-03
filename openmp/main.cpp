@@ -2,10 +2,9 @@
 #include <time.h>
 #include "genetic_algorithm.h"
 
-extern Chromosome bestChromosome;
-
-// Array to hold random seeds for each thread
-unsigned int seed[NUM_THREADS];
+Chromosome bestChromosome;  // Best chromosome found
+int num_threads;            // Number of threads
+unsigned int* seed;         // Array to hold random seeds for each thread
 
 void readInputFromFile(const std::string& filename,
                        int& numItems,
@@ -52,8 +51,8 @@ void readInputFromFile(const std::string& filename,
 
 int main()
 {
-    srand(time(NULL));
-    omp_set_num_threads(NUM_THREADS);
+    num_threads = std::atoi(std::getenv("OMP_NUM_THREADS"));
+    seed = new unsigned int[num_threads];
 
     int numItems, capacity;
     std::vector<int> weights, values;
@@ -71,7 +70,7 @@ int main()
     initializePopulation(population, numItems);
 
     srand(time(NULL));
-    for (int i = 0; i < NUM_THREADS; i++) {
+    for (int i = 0; i < num_threads; i++) {
         seed[i] = rand();
     }
 
