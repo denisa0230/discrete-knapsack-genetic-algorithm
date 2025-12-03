@@ -62,7 +62,6 @@ Chromosome crossover(const Chromosome& c1, const Chromosome& c2, int tid)
 
 void mutate(Chromosome& c, double mutationRate, int tid)
 {
-    #pragma omp parallel for
     for (int i = 0; i < (int)c.genes.size(); i++) {
         if ((double)rand_r(&seed[tid]) / RAND_MAX < mutationRate) {
             c.genes[i] = 1 - c.genes[i];
