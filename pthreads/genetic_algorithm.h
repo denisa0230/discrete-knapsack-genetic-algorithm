@@ -10,10 +10,12 @@ struct Chromosome {
 };
 
 // Fitness calculation
-int calculateFitness(const Chromosome& c,
-                     const std::vector<int>& weights,
-                     const std::vector<int>& values,
-                     int capacity);
+void calculateFitness(std::vector<Chromosome>& pop,
+                      size_t start,
+                      size_t end,
+                      const std::vector<int>& weights,
+                      const std::vector<int>& values,
+                      int capacity);
 
 // Initialize population with random chromosomes
 void initializePopulation(std::vector<Chromosome>& population, int numItems);

@@ -5,7 +5,7 @@
 #include <algorithm>
 #include <fstream>
 #include <pthread.h>
-#include "custom_semaphore.h"
+#include <semaphore.h>
 #include "genetic_algorithm.h"
 #include "thread_data.h"
 
@@ -59,12 +59,14 @@ void* thread_start(void* p_thread_data)
 
     while (true)
     {
-        sem.acquire();
+        sem_wait(&sem);
         if (done_threads)
             return NULL;
         int index = ctr.fetch_add(1);
-        if (index < (int)tasks.size()) {
+        while (index < (int)tasks.size())
+        {
             tasks[index]();
+            index = ctr.fetch_add(1);
         }
         pthread_barrier_wait(&barrier);
     }
@@ -81,7 +83,7 @@ int main(int argc, char* argv[])
     srand(time(NULL));
 
     int numItems, capacity;
-    std::vector<int> weights(numItems), values(numItems);
+    std::vector<int> weights, values;
     int populationSize, generations;
     double mutationRate, crossoverRate, reproductionRate;
     timespec start, end;
@@ -97,9 +99,10 @@ int main(int argc, char* argv[])
 
     std::vector<pthread_t> threads(NUM_THREADS);
     std::vector<thread_data> th_data(NUM_THREADS);
+    sem_init(&sem, 0, 0);
     pthread_barrier_init(&barrier, NULL, NUM_THREADS + 1);
     done_threads = false;
-    for (int i = 0; i < NUM_THREADS; i++)
+    for (std::size_t i = 0; i < NUM_THREADS; i++)
     {
         th_data[i].id = i;
         th_data[i].seed = rand();
@@ -112,10 +115,10 @@ int main(int argc, char* argv[])
     }
 
     done_threads = true;
-    for (int i = 0; i < NUM_THREADS; i++)
-        sem.release();
+    for (std::size_t i = 0; i < NUM_THREADS; i++)
+        sem_post(&sem);
 
-    for (int i = 0; i < NUM_THREADS; i++)
+    for (std::size_t i = 0; i < NUM_THREADS; i++)
         pthread_join(threads[i], NULL);
 
     clock_gettime(CLOCK_MONOTONIC, &end);
