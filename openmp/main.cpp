@@ -4,7 +4,6 @@
 
 Chromosome bestChromosome;  // Best chromosome found
 int num_threads;            // Number of threads
-unsigned int* seed;         // Array to hold random seeds for each thread
 
 void readInputFromFile(const std::string& filename,
                        int& numItems,
@@ -52,7 +51,6 @@ void readInputFromFile(const std::string& filename,
 int main()
 {
     num_threads = std::atoi(std::getenv("OMP_NUM_THREADS"));
-    seed = new unsigned int[num_threads];
 
     int numItems, capacity;
     std::vector<int> weights, values;
@@ -67,12 +65,7 @@ int main()
 
     // Initialize population
     std::vector<Chromosome> population(populationSize);
-    initializePopulation(population, numItems);
-
-    srand(time(NULL));
-    for (int i = 0; i < num_threads; i++) {
-        seed[i] = rand();
-    }
+    init(population, numItems);
 
     // GA loop
     for (int i = 0; i < generations; i++) {

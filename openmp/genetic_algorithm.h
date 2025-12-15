@@ -7,6 +7,8 @@
 #include <ctime>
 #include <algorithm>
 #include <omp.h>
+#include <fstream>
+#include <time.h>
 
 // Chromosome representation
 struct Chromosome {
@@ -20,8 +22,8 @@ int calculateFitness(const Chromosome& c,
                      const std::vector<int>& values,
                      int capacity);
 
-// Initialize population with random chromosomes
-void initializePopulation(std::vector<Chromosome>& population, int numItems);
+// Initialize population with random chromosomes and create thread-local seeds
+void init(std::vector<Chromosome>& population, int numItems);
 
 // Perform tournament selection
 Chromosome tournamentSelection(const std::vector<Chromosome>& population, int tid);

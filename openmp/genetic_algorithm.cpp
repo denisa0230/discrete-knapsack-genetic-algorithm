@@ -2,9 +2,11 @@
 
 extern Chromosome bestChromosome;
 extern int num_threads;
-extern unsigned int* seed;
 
-// Calculate fitness of a chromosome
+// Thread-local seed for rand_r function
+unsigned int seed;
+#pragma omp threadprivate(seed)
+
 int calculateFitness(const Chromosome& c,
                      const std::vector<int>& weights,
                      const std::vector<int>& values,
@@ -25,23 +27,29 @@ int calculateFitness(const Chromosome& c,
     return totalValue;
 }
 
-void initializePopulation(std::vector<Chromosome>& population, int numItems)
+void init(std::vector<Chromosome>& population, int numItems)
 {
-    #pragma omp parallel for
-    for (int i = 0; i < (int)population.size(); i++) {
-        int tid = omp_get_thread_num();
-        Chromosome& c = population[i];
-        c.genes.resize(numItems);
-        for (int i = 0; i < numItems; i++) {
-            c.genes[i] = (rand_r(&seed[tid]) % 100 < 1) ? 1 : 0; // 1% chance of being 1
+    #pragma omp parallel
+    {
+        // Initialize thread-local seed
+        seed = 42 + omp_get_thread_num();
+
+        // Initialize chromosomes
+        #pragma omp for
+        for (int i = 0; i < (int)population.size(); i++) {
+            Chromosome& c = population[i];
+            c.genes.resize(numItems);
+            for (int i = 0; i < numItems; i++) {
+                c.genes[i] = (rand_r(&seed) % 100 < 1) ? 1 : 0; // 1% chance of being 1
+            }
         }
     }
 }
 
 Chromosome tournamentSelection(const std::vector<Chromosome>& population, int tid)
 {
-    int i = rand_r(&seed[tid]) % population.size();
-    int j = rand_r(&seed[tid]) % population.size();
+    int i = rand_r(&seed) % population.size();
+    int j = rand_r(&seed) % population.size();
     return (population[i].fitness > population[j].fitness) 
             ? population[i] 
             : population[j];
@@ -50,7 +58,7 @@ Chromosome tournamentSelection(const std::vector<Chromosome>& population, int ti
 Chromosome crossover(const Chromosome& c1, const Chromosome& c2, int tid)
 {
     int n = c1.genes.size();
-    int point = rand_r(&seed[tid]) % n;
+    int point = rand_r(&seed) % n;
 
     Chromosome child;
     child.genes.resize(n);
@@ -65,7 +73,7 @@ Chromosome crossover(const Chromosome& c1, const Chromosome& c2, int tid)
 void mutate(Chromosome& c, double mutationRate, int tid)
 {
     for (int i = 0; i < (int)c.genes.size(); i++) {
-        if ((double)rand_r(&seed[tid]) / RAND_MAX < mutationRate) {
+        if ((double)rand_r(&seed) / RAND_MAX < mutationRate) {
             c.genes[i] = 1 - c.genes[i];
         }
     }
@@ -126,7 +134,7 @@ void evolvePopulation(std::vector<Chromosome>& population,
         Chromosome child;
 
         // Apply crossover depending on rate
-        if ((double)rand_r(&seed[tid]) / RAND_MAX < crossoverRate) {
+        if ((double)rand_r(&seed) / RAND_MAX < crossoverRate) {
             child = crossover(p1, p2, tid);
         } else {
             child = p1;  // no crossover, copy parent
