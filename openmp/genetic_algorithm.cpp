@@ -12,7 +12,6 @@ int calculateFitness(const Chromosome& c,
 {
     int totalWeight = 0, totalValue = 0;
 
-    #pragma omp parallel for reduction(+:totalWeight, totalValue)
     for (int i = 0; i < (int)c.genes.size(); i++) {
         if (c.genes[i] == 1) {
             totalWeight += weights[i];
@@ -28,10 +27,13 @@ int calculateFitness(const Chromosome& c,
 
 void initializePopulation(std::vector<Chromosome>& population, int numItems)
 {
-    for (auto& c : population) {
+    #pragma omp parallel for
+    for (int i = 0; i < (int)population.size(); i++) {
+        int tid = omp_get_thread_num();
+        Chromosome& c = population[i];
         c.genes.resize(numItems);
         for (int i = 0; i < numItems; i++) {
-            c.genes[i] = (rand() % 100 < 1) ? 1 : 0; // 1% chance of being 1
+            c.genes[i] = (rand_r(&seed[tid]) % 100 < 1) ? 1 : 0; // 1% chance of being 1
         }
     }
 }
@@ -89,8 +91,11 @@ void evolvePopulation(std::vector<Chromosome>& population,
     size_t populationSize = population.size();
 
     // 1. Evaluate fitness
-    for (auto& c : population)
+    #pragma omp parallel for
+    for (unsigned int i = 0; i < populationSize; i++) {
+        Chromosome& c = population[i];
         c.fitness = calculateFitness(c, weights, values, capacity);
+    }
 
     // Sort for reproduction (elitism)
     std::sort(population.begin(), population.end(),
