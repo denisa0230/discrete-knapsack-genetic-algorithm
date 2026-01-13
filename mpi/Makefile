@@ -16,4 +16,4 @@ clean:
 	rm -f $(OBJS) $(TARGET)
 
 run: $(TARGET)
-	mpirun -np 1 ./$(TARGET)
+	mpirun ./$(TARGET)

@@ -84,33 +84,20 @@ int main(int argc, char* argv[])
         evolvePopulation(population, weights, values, capacity, mutationRate, crossoverRate, reproductionRate);
     }
 
-    int localFitness = bestChromosome.fitness;
-    std::vector<int> allFitness;
-    if (rank == 0)
-    {
-        allFitness.resize(size);
-        MPI_Gather(&localFitness, 1, MPI_INT, allFitness.data(), 1, MPI_INT, 0, MPI_COMM_WORLD);
-        int bestRank = 0;
-        for (int i = 1; i < size; i++)
-            if (allFitness[i] > allFitness[bestRank])
-                bestRank = i;
-        MPI_Bcast(&bestRank, 1, MPI_INT, 0, MPI_COMM_WORLD);
-        MPI_Bcast(&bestChromosome.fitness, 1, MPI_INT, bestRank, MPI_COMM_WORLD);
+    if (rank == 0) {
+        std::vector<int> allFitness(size);
+        MPI_Gather(&bestChromosome.fitness, 1, MPI_INT, allFitness.data(), 1, MPI_INT, 0, MPI_COMM_WORLD);
+        int bestFitness = *std::max_element(allFitness.begin(), allFitness.end());
 
         clock_gettime(CLOCK_MONOTONIC, &end);
         double elapsed = end.tv_sec - start.tv_sec + (end.tv_nsec - start.tv_nsec) / 1e9;
 
         // Print results
         std::cout << "Best solution found:\n";
-        std::cout << "Value = " << bestChromosome.fitness << "\n";
+        std::cout << "Value = " << bestFitness << "\n";
         std::cout << "Time elapsed: " << elapsed << " seconds\n";
-    }
-    else
-    {
-        MPI_Gather(&localFitness, 1, MPI_INT, allFitness.data(), 1, MPI_INT, 0, MPI_COMM_WORLD);
-        int bestRank;
-        MPI_Bcast(&bestRank, 1, MPI_INT, 0, MPI_COMM_WORLD);
-        MPI_Bcast(&bestChromosome.fitness, 1, MPI_INT, bestRank, MPI_COMM_WORLD);
+    } else {
+        MPI_Gather(&bestChromosome.fitness, 1, MPI_INT, NULL, 1, MPI_INT, 0, MPI_COMM_WORLD);
     }
 
     MPI_Finalize();
