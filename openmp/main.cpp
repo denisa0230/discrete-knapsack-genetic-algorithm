@@ -1,9 +1,14 @@
+#include <iostream>
+#include <vector>
+#include <cstdlib>
+#include <ctime>
+#include <algorithm>
 #include <fstream>
 #include <time.h>
+#include <omp.h>
 #include "genetic_algorithm.h"
 
-Chromosome bestChromosome;  // Best chromosome found
-int num_threads;            // Number of threads
+extern Chromosome bestChromosome;
 
 void readInputFromFile(const std::string& filename,
                        int& numItems,
@@ -50,10 +55,11 @@ void readInputFromFile(const std::string& filename,
 
 int main()
 {
-    num_threads = std::atoi(std::getenv("OMP_NUM_THREADS"));
+    srand(time(NULL));
+    int num_threads = std::atoi(std::getenv("OMP_NUM_THREADS"));
 
     int numItems, capacity;
-    std::vector<int> weights, values;
+    std::vector<int> weights(numItems), values(numItems);
     int populationSize, generations;
     double mutationRate, crossoverRate, reproductionRate;
     timespec start, end;
@@ -64,13 +70,25 @@ int main()
     clock_gettime(CLOCK_MONOTONIC, &start);
 
     // Initialize population
-    std::vector<Chromosome> population(populationSize);
-    init(population, numItems);
+    // std::vector<Chromosome> population(populationSize);
+    // init(population, numItems);
 
     // GA loop
-    for (int i = 0; i < generations; i++) {
-        evolvePopulation(population, weights, values, capacity, mutationRate, crossoverRate, reproductionRate);
+    std::vector<int> results(num_threads);
+    #pragma omp parallel
+    {
+        std::vector<Chromosome> localPopulation(populationSize / num_threads);
+        init(localPopulation, numItems);
+        int t = omp_get_thread_num();
+        for (int i = 0; i < generations; i++) {
+            results[t] = evolvePopulation(localPopulation, weights, values, capacity, mutationRate, crossoverRate, reproductionRate);
+        }
     }
+
+    bestChromosome.fitness = results[0];
+    for (int i = 1; i < results.size(); i++)
+        if (results[i] > bestChromosome.fitness)
+            bestChromosome.fitness = results[i];
 
     clock_gettime(CLOCK_MONOTONIC, &end);
     double elapsed = end.tv_sec - start.tv_sec + (end.tv_nsec - start.tv_nsec) / 1e9;

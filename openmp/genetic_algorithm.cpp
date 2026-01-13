@@ -1,12 +1,21 @@
+#include <iostream>
+#include <vector>
+#include <cstdlib>
+#include <ctime>
+#include <algorithm>
+#include <omp.h>
 #include "genetic_algorithm.h"
 
-extern Chromosome bestChromosome;
-extern int num_threads;
-
-// Thread-local seed for rand_r function
 unsigned int seed;
 #pragma omp threadprivate(seed)
 
+int localBestFitness;
+#pragma omp threadprivate(localBestFitness)
+
+// Global best chromosome
+Chromosome bestChromosome;
+
+// Calculate fitness of a chromosome
 int calculateFitness(const Chromosome& c,
                      const std::vector<int>& weights,
                      const std::vector<int>& values,
@@ -14,7 +23,7 @@ int calculateFitness(const Chromosome& c,
 {
     int totalWeight = 0, totalValue = 0;
 
-    for (int i = 0; i < (int)c.genes.size(); i++) {
+    for (size_t i = 0; i < (int)c.genes.size(); i++) {
         if (c.genes[i] == 1) {
             totalWeight += weights[i];
             totalValue  += values[i];
@@ -46,7 +55,7 @@ void init(std::vector<Chromosome>& population, int numItems)
     }
 }
 
-Chromosome tournamentSelection(const std::vector<Chromosome>& population, int tid)
+Chromosome tournamentSelection(const std::vector<Chromosome>& population)
 {
     int i = rand_r(&seed) % population.size();
     int j = rand_r(&seed) % population.size();
@@ -55,7 +64,7 @@ Chromosome tournamentSelection(const std::vector<Chromosome>& population, int ti
             : population[j];
 }
 
-Chromosome crossover(const Chromosome& c1, const Chromosome& c2, int tid)
+Chromosome crossover(const Chromosome& c1, const Chromosome& c2)
 {
     int n = c1.genes.size();
     int point = rand_r(&seed) % n;
@@ -70,7 +79,7 @@ Chromosome crossover(const Chromosome& c1, const Chromosome& c2, int tid)
     return child;
 }
 
-void mutate(Chromosome& c, double mutationRate, int tid)
+void mutate(Chromosome& c, double mutationRate)
 {
     for (int i = 0; i < (int)c.genes.size(); i++) {
         if ((double)rand_r(&seed) / RAND_MAX < mutationRate) {
@@ -82,13 +91,13 @@ void mutate(Chromosome& c, double mutationRate, int tid)
 void updateBest(const std::vector<Chromosome>& population)
 {
     for (const auto& c : population) {
-        if (c.fitness > bestChromosome.fitness) {
-            bestChromosome = c;
+        if (c.fitness > localBestFitness) {
+            localBestFitness = c.fitness;
         }
     }
 }
 
-void evolvePopulation(std::vector<Chromosome>& population,
+int evolvePopulation(std::vector<Chromosome>& population,
                       const std::vector<int>& weights,
                       const std::vector<int>& values,
                       int capacity,
@@ -99,11 +108,8 @@ void evolvePopulation(std::vector<Chromosome>& population,
     size_t populationSize = population.size();
 
     // 1. Evaluate fitness
-    #pragma omp parallel for
-    for (unsigned int i = 0; i < populationSize; i++) {
-        Chromosome& c = population[i];
+    for (auto& c : population)
         c.fitness = calculateFitness(c, weights, values, capacity);
-    }
 
     // Sort for reproduction (elitism)
     std::sort(population.begin(), population.end(),
@@ -116,34 +122,33 @@ void evolvePopulation(std::vector<Chromosome>& population,
     // Number of elite survivors
     int reproduceCount = reproductionRate * populationSize;
 
-    std::vector<Chromosome> newPopulation(populationSize);
+    std::vector<Chromosome> newPopulation;
+    newPopulation.reserve(populationSize);
 
     // 2. Reproduction (copy best individuals)
     for (int i = 0; i < reproduceCount; i++) {
-        newPopulation[i] = population[i];  // copy directly
+        newPopulation.push_back(population[i]);  // copy directly
     }
 
     // 3. Fill rest of new population
-    #pragma omp parallel for
-    for (unsigned int i = reproduceCount; i < populationSize; i++) {
-        int tid = omp_get_thread_num();
-
-        Chromosome p1 = tournamentSelection(population, tid);
-        Chromosome p2 = tournamentSelection(population, tid);
+    while (newPopulation.size() < populationSize) {
+        Chromosome p1 = tournamentSelection(population);
+        Chromosome p2 = tournamentSelection(population);
 
         Chromosome child;
 
         // Apply crossover depending on rate
         if ((double)rand_r(&seed) / RAND_MAX < crossoverRate) {
-            child = crossover(p1, p2, tid);
+            child = crossover(p1, p2);
         } else {
             child = p1;  // no crossover, copy parent
         }
 
-        mutate(child, mutationRate, tid);
+        mutate(child, mutationRate);
 
-        newPopulation[i] = child;
+        newPopulation.push_back(child);
     }
 
     population = newPopulation;
+    return localBestFitness;
 }

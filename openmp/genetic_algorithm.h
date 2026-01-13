@@ -2,13 +2,6 @@
 #define GENETIC_ALGORITHM_H
 
 #include <vector>
-#include <iostream>
-#include <cstdlib>
-#include <ctime>
-#include <algorithm>
-#include <omp.h>
-#include <fstream>
-#include <time.h>
 
 // Chromosome representation
 struct Chromosome {
@@ -22,23 +15,23 @@ int calculateFitness(const Chromosome& c,
                      const std::vector<int>& values,
                      int capacity);
 
-// Initialize population with random chromosomes and create thread-local seeds
+// Initialize population with random chromosomes
 void init(std::vector<Chromosome>& population, int numItems);
 
 // Perform tournament selection
-Chromosome tournamentSelection(const std::vector<Chromosome>& population, int tid);
+Chromosome tournamentSelection(const std::vector<Chromosome>& population);
 
 // Create a child chromosome via single-point crossover
-Chromosome crossover(const Chromosome& p1, const Chromosome& p2, int tid);
+Chromosome crossover(const Chromosome& p1, const Chromosome& p2);
 
 // Mutate a chromosome
-void mutate(Chromosome& c, double mutationRate, int tid);
+void mutate(Chromosome& c, double mutationRate);
 
 // Update global best chromosome
 void updateBest(const std::vector<Chromosome>& population);
 
 // Evolve population for one generation
-void evolvePopulation(std::vector<Chromosome>& population,
+int evolvePopulation(std::vector<Chromosome>& population,
                       const std::vector<int>& weights,
                       const std::vector<int>& values,
                       int capacity,
