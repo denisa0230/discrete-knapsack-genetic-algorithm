@@ -1,0 +1,1578 @@
+2 [139833749072768] INFO perfrun.launcher <> - Launcher main begin
+3 [139833749072768] INFO perfrun.launcher <> - MessageCatalogInit finished
+3 [139833749072768] INFO perfrun.launcher <> - Launcher instance created
+3 [139833749072768] INFO perfrun.launcher <> - argc = 7; cmdline = /opt/intel/oneapi/vtune/2024.2/bin64/amplxe-runss --ui-output-format xml --ui-output-fd 10 --option-file /export/home/acs/stud/a/andrei.miga/app/knapsack-problem/serial/r000ps/config/runsa.options 
+43 [139833749072768] INFO perfrun.perfcollector <> - SEP tool path: /opt/intel/oneapi/vtune/2024.2/bin64/sep
+48 [139833749072768] INFO perfrun.launcher <> - create msngr2::ICliToolContext
+48 [139833749072768] INFO perfrun.launcher <> - create file finder object
+48 [139833749072768] INFO perfrun.launcher <> - create a result directory: pattern = /export/home/acs/stud/a/andrei.miga/app/knapsack-problem/serial/r000ps pid = 4294967295
+51 [139833749072768] INFO perfrun.sdk <> - checked that the directory /export/home/acs/stud/a/andrei.miga/app/knapsack-problem/serial/r000ps is a local directory
+52 [139833749072768] INFO perfrun.sdk <> - the directory /export/home/acs/stud/a/andrei.miga/app/knapsack-problem/serial/r000ps is located on a share or its FS ID is unknown 12805120
+52 [139833749072768] INFO perfrun.sdk <> - checked that the directory /tmp/amplxe-tmp-andrei.miga is a local directory
+52 [139833749072768] INFO perfrun.sdk <> - the directory /tmp/amplxe-tmp-andrei.miga is a local directory with FS type ID 61267
+52 [139833749072768] INFO perfrun.launcher <> - Create a local result directory /tmp/amplxe-tmp-andrei.miga/amplxe-res-2670279-8372650246796353 due to the user result path /export/home/acs/stud/a/andrei.miga/app/knapsack-problem/serial/r000ps is located on a share
+52 [139833749072768] INFO perfrun.launcher <> - create data directory = /tmp/amplxe-tmp-andrei.miga/amplxe-res-2670279-8372650246796353/data.0
+53 [139833749072768] INFO perfrun.launcher <> - create data directory = /export/home/acs/stud/a/andrei.miga/app/knapsack-problem/serial/r000ps/data.0
+53 [139833749072768] INFO perfrun.launcher <> - Creating the master collection flag
+60 [139833749072768] INFO perfrun.launcher <> - Done creating the master collection flag
+64 [139833621849856] INFO perfrun.launcher <> - plugin [remoteplug] was disabled because it doesn't support the given collection type.
+64 [139833621849856] INFO perfrun.sdk <> - Allocating TMU :/tmp/amplxe-tmp-andrei.miga/amplxe-res-2670279-8372650246796353/data.0/systemcollector-2670279-haswell-wn40.grid.pub.ro.sc
+64 [139833621849856] INFO perfrun.launcher <> - plugin [itt] was disabled because it doesn't support the given collection type.
+64 [139833621849856] INFO perfrun.launcher <> - plugin [ptracecollector] was disabled because it doesn't support the given collection type.
+64 [139833621849856] INFO perfrun.launcher <> - plugin [gpu] was disabled because it doesn't support the given collection type.
+64 [139833621849856] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+64 [139833621849856] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+64 [139833621849856] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+64 [139833621849856] INFO perfrun.mrte <> - system-wide mode is 0
+64 [139833621849856] INFO perfrun.mrte <> - Getting  mrte profiling environment ...
+70 [139833621849856] INFO perfrun.mrte <> - INTEL_MRTE_DATA_DIR=/tmp/amplxe-tmp-andrei.miga/amplxe-res-2670279-8372650246796353/data.0
+70 [139833621849856] INFO perfrun.mrte <> - INTEL_MRTE_HOST_NAME=haswell-wn40.grid.pub.ro
+70 [139833621849856] INFO perfrun.mrte <> - JAVA_TOOL_OPTIONS=-agentlib:amplxe_samplingmrte_javaprof_1.0 -Dsun.boot.library.path=/opt/intel/oneapi/vtune/2024.2/lib32/runtime:/opt/intel/oneapi/vtune/2024.2/lib64/runtime
+70 [139833621849856] INFO perfrun.mrte <> - LD_LIBRARY_PATH=/opt/intel/oneapi/vtune/2024.2/lib32/runtime:/opt/intel/oneapi/vtune/2024.2/lib64/runtime
+70 [139833621849856] INFO perfrun.mrte <> - CORECLR_ENABLE_PROFILING=1
+70 [139833621849856] INFO perfrun.mrte <> - CORECLR_PROFILER={AA5E4821-E3B1-479c-B7FF-5AD047D22CED}
+70 [139833621849856] INFO perfrun.mrte <> - CORECLR_PROFILER_PATH=/opt/intel/oneapi/vtune/2024.2/lib64/libamplxe_samplingmrte_clrprof_1.0.so
+70 [139833621849856] INFO perfrun.mrte <> - INTEL_MRTE_PROFILER_MODE=mixed
+70 [139833621849856] INFO perfrun.mrte <> - Data directory: /tmp/amplxe-tmp-andrei.miga/amplxe-res-2670279-8372650246796353/data.0
+70 [139833621849856] INFO perfrun.mrte <> - Mrte plugin is initialized
+70 [139833621849856] INFO perfrun.launcher <> - plugin [emon] was disabled because it doesn't support the given collection type.
+70 [139833621849856] INFO perfrun.launcher <> - plugin [cuscol] was disabled because it doesn't support the given collection type.
+70 [139833621849856] INFO perfrun.launcher <> - plugin [stdsrc] was disabled because it doesn't support the given collection type.
+70 [139833621849856] INFO perfrun.launcher <> - plugin [sep] was disabled because it doesn't support the given collection type.
+70 [139833621849856] INFO perfrun.launcher <> - plugin [vtsspp] was disabled because it doesn't support the given collection type.
+70 [139833621849856] INFO perfrun.perfcollector <> - Platform type: 99
+70 [139833621849856] INFO perfrun.sdk <> - Reading value (2) from file: /proc/sys/kernel/perf_event_paranoid
+70 [139833621849856] INFO perfrun.perfcollector <> - checking access to: /opt/intel/oneapi/vtune/2024.2/bin64/amplxe-perf-priv
+71 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/software
+71 [139833621849856] INFO perfrun.perfcollector <> - format: pmu format subdir doesn't exist
+71 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: software
+71 [139833621849856] INFO perfrun.perfcollector <> - pmu added: software, idx: 0
+71 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_imc_3
+71 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+71 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+71 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+71 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+71 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+71 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_IMC_PMU_DETAILS
+71 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format,events
+71 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_imc, idx: 3
+71 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_r2pcie
+71 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+71 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+71 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+71 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+71 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+71 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: uncore_r2pcie
+71 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+71 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_r2pcie, idx: 0
+71 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_sbox_0
+71 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+71 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+71 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+71 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+71 [139833621849856] INFO perfrun.perfcollector <> - format: tid_en: config:19, mask:19
+71 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+71 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: uncore_sbox
+71 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+71 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_sbox, idx: 0
+71 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_qpi_1
+71 [139833621849856] INFO perfrun.perfcollector <> - format: mask_rnid4: config2:31, mask:31
+71 [139833621849856] INFO perfrun.perfcollector <> - format: mask_rnid30: config2:32-35, mask:32-35
+71 [139833621849856] INFO perfrun.perfcollector <> - format: match_rnid30: config1:32-35, mask:32-35
+71 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7,21, mask:0-7,21
+71 [139833621849856] INFO perfrun.perfcollector <> - format: match0: config1:0-31, mask:0-31
+71 [139833621849856] INFO perfrun.perfcollector <> - format: match_rds: config1:48-51, mask:48-51
+71 [139833621849856] INFO perfrun.perfcollector <> - format: mask_rds: config2:48-51, mask:48-51
+71 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+71 [139833621849856] INFO perfrun.perfcollector <> - format: mask1: config2:32-63, mask:32-63
+71 [139833621849856] INFO perfrun.perfcollector <> - format: match_dnid: config1:13-17, mask:13-17
+71 [139833621849856] INFO perfrun.perfcollector <> - format: mask_dnid: config2:13-17, mask:13-17
+71 [139833621849856] INFO perfrun.perfcollector <> - format: match_vnw: config1:3-4, mask:3-4
+71 [139833621849856] INFO perfrun.perfcollector <> - format: mask_vnw: config2:3-4, mask:3-4
+71 [139833621849856] INFO perfrun.perfcollector <> - format: mask_mc: config2:9-12, mask:9-12
+71 [139833621849856] INFO perfrun.perfcollector <> - format: match1: config1:32-63, mask:32-63
+71 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+71 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+71 [139833621849856] INFO perfrun.perfcollector <> - format: match_opc: config1:5-8, mask:5-8
+71 [139833621849856] INFO perfrun.perfcollector <> - format: mask_opc: config2:5-8, mask:5-8
+71 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+71 [139833621849856] INFO perfrun.perfcollector <> - format: match_rnid4: config1:31, mask:31
+71 [139833621849856] INFO perfrun.perfcollector <> - format: mask0: config2:0-31, mask:0-31
+71 [139833621849856] INFO perfrun.perfcollector <> - format: match_mc: config1:9-12, mask:9-12
+71 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_QPI_PMU_DETAILS
+71 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+71 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_qpi, idx: 1
+71 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_cbox_6
+71 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+71 [139833621849856] INFO perfrun.perfcollector <> - format: filter_link: config1:6-8, mask:6-8
+71 [139833621849856] INFO perfrun.perfcollector <> - format: filter_c6: config1:61, mask:61
+71 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+71 [139833621849856] INFO perfrun.perfcollector <> - format: filter_isoc: config1:63, mask:63
+71 [139833621849856] INFO perfrun.perfcollector <> - format: filter_tid: config1:0-5, mask:0-5
+71 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nid: config1:32-47, mask:32-47
+71 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nc: config1:62, mask:62
+71 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+72 [139833621849856] INFO perfrun.perfcollector <> - format: tid_en: config:19, mask:19
+72 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_state: config1:17-23, mask:17-23
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_opc: config1:52-60, mask:52-60
+72 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_CBOX_PMU_DETAILS
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_cbox, idx: 6
+72 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_imc_1
+72 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+72 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+72 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+72 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+72 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+72 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_IMC_PMU_DETAILS
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format,events
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_imc, idx: 1
+72 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/power
+72 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+72 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: power
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format,events
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu added: power, idx: 0
+72 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_cbox_4
+72 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_link: config1:6-8, mask:6-8
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_c6: config1:61, mask:61
+72 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_isoc: config1:63, mask:63
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_tid: config1:0-5, mask:0-5
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nid: config1:32-47, mask:32-47
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nc: config1:62, mask:62
+72 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+72 [139833621849856] INFO perfrun.perfcollector <> - format: tid_en: config:19, mask:19
+72 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_state: config1:17-23, mask:17-23
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_opc: config1:52-60, mask:52-60
+72 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_CBOX_PMU_DETAILS
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_cbox, idx: 4
+72 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uprobe
+72 [139833621849856] INFO perfrun.perfcollector <> - format: ref_ctr_offset: config:32-63, mask:32-63
+72 [139833621849856] INFO perfrun.perfcollector <> - format: retprobe: config:0, mask:0
+72 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: uprobe
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uprobe, idx: 0
+72 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/cpu
+72 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+72 [139833621849856] INFO perfrun.perfcollector <> - format: pc: config:19, mask:19
+72 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+72 [139833621849856] INFO perfrun.perfcollector <> - format: any: config:21, mask:21
+72 [139833621849856] INFO perfrun.perfcollector <> - format: offcore_rsp: config1:0-63, mask:0-63
+72 [139833621849856] INFO perfrun.perfcollector <> - format: ldlat: config1:0-15, mask:0-15
+72 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+72 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+72 [139833621849856] INFO perfrun.perfcollector <> - format: cmask: config:24-31, mask:24-31
+72 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_CPU_PMU_DETAILS
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format,events,ldlat,offcore_rsp
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu added: cpu, idx: 0
+72 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_r3qpi_0
+72 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+72 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+72 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+72 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+72 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+72 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: uncore_r3qpi
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_r3qpi, idx: 0
+72 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/cstate_core
+72 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-63, mask:0-63
+72 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: cstate_core
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format,events
+72 [139833621849856] INFO perfrun.perfcollector <> - pmu added: cstate_core, idx: 0
+72 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_cbox_2
+72 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_link: config1:6-8, mask:6-8
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_c6: config1:61, mask:61
+72 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_isoc: config1:63, mask:63
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_tid: config1:0-5, mask:0-5
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nid: config1:32-47, mask:32-47
+72 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nc: config1:62, mask:62
+72 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+72 [139833621849856] INFO perfrun.perfcollector <> - format: tid_en: config:19, mask:19
+72 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_state: config1:17-23, mask:17-23
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_opc: config1:52-60, mask:52-60
+73 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_CBOX_PMU_DETAILS
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_cbox, idx: 2
+73 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/breakpoint
+73 [139833621849856] INFO perfrun.perfcollector <> - format: pmu format subdir doesn't exist
+73 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: breakpoint
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu added: breakpoint, idx: 0
+73 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_ha_0
+73 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+73 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+73 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+73 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+73 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+73 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: uncore_ha
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_ha, idx: 0
+73 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_cbox_0
+73 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_link: config1:6-8, mask:6-8
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_c6: config1:61, mask:61
+73 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_isoc: config1:63, mask:63
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_tid: config1:0-5, mask:0-5
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nid: config1:32-47, mask:32-47
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nc: config1:62, mask:62
+73 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+73 [139833621849856] INFO perfrun.perfcollector <> - format: tid_en: config:19, mask:19
+73 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_state: config1:17-23, mask:17-23
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_opc: config1:52-60, mask:52-60
+73 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_CBOX_PMU_DETAILS
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_cbox, idx: 0
+73 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/tracepoint
+73 [139833621849856] INFO perfrun.perfcollector <> - format: pmu format subdir doesn't exist
+73 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: tracepoint
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu added: tracepoint, idx: 0
+73 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/cstate_pkg
+73 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-63, mask:0-63
+73 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: cstate_pkg
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format,events
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu added: cstate_pkg, idx: 0
+73 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_imc_4
+73 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+73 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+73 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+73 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+73 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+73 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_IMC_PMU_DETAILS
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format,events
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_imc, idx: 4
+73 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_ubox
+73 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+73 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_tid: config1:0, mask:0
+73 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+73 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+73 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-28, mask:24-28
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_cid: config1:5, mask:5
+73 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: uncore_ubox
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_ubox, idx: 0
+73 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_sbox_1
+73 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+73 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+73 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+73 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+73 [139833621849856] INFO perfrun.perfcollector <> - format: tid_en: config:19, mask:19
+73 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+73 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: uncore_sbox
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+73 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_sbox, idx: 1
+73 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_cbox_7
+73 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_link: config1:6-8, mask:6-8
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_c6: config1:61, mask:61
+73 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_isoc: config1:63, mask:63
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_tid: config1:0-5, mask:0-5
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nid: config1:32-47, mask:32-47
+73 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nc: config1:62, mask:62
+74 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+74 [139833621849856] INFO perfrun.perfcollector <> - format: tid_en: config:19, mask:19
+74 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+74 [139833621849856] INFO perfrun.perfcollector <> - format: filter_state: config1:17-23, mask:17-23
+74 [139833621849856] INFO perfrun.perfcollector <> - format: filter_opc: config1:52-60, mask:52-60
+74 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_CBOX_PMU_DETAILS
+74 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+74 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_cbox, idx: 7
+74 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_imc_2
+74 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+74 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+74 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+74 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+74 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+74 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_IMC_PMU_DETAILS
+74 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format,events
+74 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_imc, idx: 2
+74 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/kprobe
+74 [139833621849856] INFO perfrun.perfcollector <> - format: retprobe: config:0, mask:0
+74 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: kprobe
+74 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+74 [139833621849856] INFO perfrun.perfcollector <> - pmu added: kprobe, idx: 0
+74 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_qpi_0
+74 [139833621849856] INFO perfrun.perfcollector <> - format: mask_rnid4: config2:31, mask:31
+74 [139833621849856] INFO perfrun.perfcollector <> - format: mask_rnid30: config2:32-35, mask:32-35
+74 [139833621849856] INFO perfrun.perfcollector <> - format: match_rnid30: config1:32-35, mask:32-35
+74 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7,21, mask:0-7,21
+74 [139833621849856] INFO perfrun.perfcollector <> - format: match0: config1:0-31, mask:0-31
+74 [139833621849856] INFO perfrun.perfcollector <> - format: match_rds: config1:48-51, mask:48-51
+74 [139833621849856] INFO perfrun.perfcollector <> - format: mask_rds: config2:48-51, mask:48-51
+74 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+74 [139833621849856] INFO perfrun.perfcollector <> - format: mask1: config2:32-63, mask:32-63
+74 [139833621849856] INFO perfrun.perfcollector <> - format: match_dnid: config1:13-17, mask:13-17
+74 [139833621849856] INFO perfrun.perfcollector <> - format: mask_dnid: config2:13-17, mask:13-17
+74 [139833621849856] INFO perfrun.perfcollector <> - format: match_vnw: config1:3-4, mask:3-4
+74 [139833621849856] INFO perfrun.perfcollector <> - format: mask_vnw: config2:3-4, mask:3-4
+74 [139833621849856] INFO perfrun.perfcollector <> - format: mask_mc: config2:9-12, mask:9-12
+74 [139833621849856] INFO perfrun.perfcollector <> - format: match1: config1:32-63, mask:32-63
+74 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+74 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+74 [139833621849856] INFO perfrun.perfcollector <> - format: match_opc: config1:5-8, mask:5-8
+74 [139833621849856] INFO perfrun.perfcollector <> - format: mask_opc: config2:5-8, mask:5-8
+74 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+74 [139833621849856] INFO perfrun.perfcollector <> - format: match_rnid4: config1:31, mask:31
+74 [139833621849856] INFO perfrun.perfcollector <> - format: mask0: config2:0-31, mask:0-31
+74 [139833621849856] INFO perfrun.perfcollector <> - format: match_mc: config1:9-12, mask:9-12
+74 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_QPI_PMU_DETAILS
+74 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+74 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_qpi, idx: 0
+74 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_cbox_5
+74 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+74 [139833621849856] INFO perfrun.perfcollector <> - format: filter_link: config1:6-8, mask:6-8
+74 [139833621849856] INFO perfrun.perfcollector <> - format: filter_c6: config1:61, mask:61
+74 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+74 [139833621849856] INFO perfrun.perfcollector <> - format: filter_isoc: config1:63, mask:63
+74 [139833621849856] INFO perfrun.perfcollector <> - format: filter_tid: config1:0-5, mask:0-5
+74 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nid: config1:32-47, mask:32-47
+74 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nc: config1:62, mask:62
+74 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+74 [139833621849856] INFO perfrun.perfcollector <> - format: tid_en: config:19, mask:19
+74 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+74 [139833621849856] INFO perfrun.perfcollector <> - format: filter_state: config1:17-23, mask:17-23
+74 [139833621849856] INFO perfrun.perfcollector <> - format: filter_opc: config1:52-60, mask:52-60
+74 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_CBOX_PMU_DETAILS
+74 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+74 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_cbox, idx: 5
+74 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_imc_0
+74 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+74 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+74 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+74 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+74 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+74 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_IMC_PMU_DETAILS
+74 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format,events
+74 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_imc, idx: 0
+74 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_pcu
+74 [139833621849856] INFO perfrun.perfcollector <> - format: filter_band2: config1:16-23, mask:16-23
+74 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+74 [139833621849856] INFO perfrun.perfcollector <> - format: filter_band0: config1:0-7, mask:0-7
+74 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+75 [139833621849856] INFO perfrun.perfcollector <> - format: occ_invert: config:30, mask:30
+75 [139833621849856] INFO perfrun.perfcollector <> - format: occ_edge: config:14-51, mask:14-51
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_band3: config1:24-31, mask:24-31
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_band1: config1:8-15, mask:8-15
+75 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+75 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-28, mask:24-28
+75 [139833621849856] INFO perfrun.perfcollector <> - format: occ_sel: config:14-15, mask:14-15
+75 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: uncore_pcu
+75 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+75 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_pcu, idx: 0
+75 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_r3qpi_1
+75 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+75 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+75 [139833621849856] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+75 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+75 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+75 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: uncore_r3qpi
+75 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+75 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_r3qpi, idx: 1
+75 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/msr
+75 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-63, mask:0-63
+75 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: msr
+75 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format,events
+75 [139833621849856] INFO perfrun.perfcollector <> - pmu added: msr, idx: 0
+75 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_cbox_3
+75 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_link: config1:6-8, mask:6-8
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_c6: config1:61, mask:61
+75 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_isoc: config1:63, mask:63
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_tid: config1:0-5, mask:0-5
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nid: config1:32-47, mask:32-47
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nc: config1:62, mask:62
+75 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+75 [139833621849856] INFO perfrun.perfcollector <> - format: tid_en: config:19, mask:19
+75 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_state: config1:17-23, mask:17-23
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_opc: config1:52-60, mask:52-60
+75 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_CBOX_PMU_DETAILS
+75 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+75 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_cbox, idx: 3
+75 [139833621849856] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uncore_cbox_1
+75 [139833621849856] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_link: config1:6-8, mask:6-8
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_c6: config1:61, mask:61
+75 [139833621849856] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_isoc: config1:63, mask:63
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_tid: config1:0-5, mask:0-5
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nid: config1:32-47, mask:32-47
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_nc: config1:62, mask:62
+75 [139833621849856] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+75 [139833621849856] INFO perfrun.perfcollector <> - format: tid_en: config:19, mask:19
+75 [139833621849856] INFO perfrun.perfcollector <> - format: thresh: config:24-31, mask:24-31
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_state: config1:17-23, mask:17-23
+75 [139833621849856] INFO perfrun.perfcollector <> - format: filter_opc: config1:52-60, mask:52-60
+75 [139833621849856] INFO perfrun.perfcollector <> - hwInfo: PERF_CBOX_PMU_DETAILS
+75 [139833621849856] INFO perfrun.perfcollector <> - pmu caps: raw,format
+75 [139833621849856] INFO perfrun.perfcollector <> - pmu added: uncore_cbox, idx: 1
+75 [139833621849856] INFO perfrun.perfcollector <> - Perf tool path: /opt/intel/oneapi/vtune/2024.2/bin64/amplxe-perf
+75 [139833621849856] INFO perfrun.perfcollector <> - Data directory: /tmp/amplxe-tmp-andrei.miga/amplxe-res-2670279-8372650246796353/data.0
+75 [139833621849856] INFO perfrun.perfcollector <> - Temp directory: /tmp/amplxe-tmp-andrei.miga
+75 [139833621849856] INFO perfrun.perfcollector <> - Perf sync path: /opt/intel/oneapi/vtune/2024.2/bin64/amplxe-perf-sync
+75 [139833621849856] INFO perfrun.perfcollector <> - Hypervisor = None
+75 [139833621849856] INFO perfrun.perfcollector <> - Counting mode is requested
+75 [139833621849856] INFO perfrun.perfcollector <> - Sample after multiplier: 1
+75 [139833621849856] INFO perfrun.sdk <> - runCmd: /opt/intel/oneapi/vtune/2024.2/bin64/sep -dry-run -sam 1 -ec CPU_CLK_UNHALTED.THREAD:sa=2600000,CPU_CLK_UNHALTED.REF_TSC:sample:sa=2600000,INST_RETIRED.ANY:sample:sa=2600000,CPU_CLK_UNHALTED.REF_XCLK:sa=100003,CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE:sa=100003,UOPS_RETIRED.RETIRE_SLOTS:sample:sa=2000003,CPU_CLK_UNHALTED.THREAD_P,CYCLE_ACTIVITY.CYCLES_NO_EXECUTE:sa=2000003,CYCLE_ACTIVITY.STALLS_LDM_PENDING:sa=2000003,IDQ_UOPS_NOT_DELIVERED.CORE:sa=2000003,IDQ_UOPS_NOT_DELIVERED.CYCLES_0_UOPS_DELIV.CORE:sa=2000003,INT_MISC.RECOVERY_CYCLES:sa=2000003,RESOURCE_STALLS.SB:sa=2000003,RS_EVENTS.EMPTY_CYCLES:sa=2000003,RS_EVENTS.EMPTY_END,UOPS_EXECUTED.CORE:cmask=1:sa=2000003,UOPS_EXECUTED.CORE:cmask=2:sa=2000003,UOPS_EXECUTED.CORE:cmask=3:sa=2000003,UOPS_ISSUED.ANY:sa=2000003,CYCLE_ACTIVITY.STALLS_L1D_PENDING:sa=2000003,CYCLE_ACTIVITY.STALLS_L2_PENDING:sa=2000003,MEM_LOAD_UOPS_RETIRED.L3_HIT_PS:sa=50003,MEM_LOAD_UOPS_RETIRED.L3_MISS_PS:sa=50003,OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DATA_RD:sa=2000003,OFFCORE_REQUESTS_OUTSTANDING.ALL_DATA_RD:cmask=6:sa=2000003,MEM_UOPS_RETIRED.ALL_LOADS_PS:sa=100003,MEM_UOPS_RETIRED.ALL_STORES_PS:sa=100003,MEM_LOAD_UOPS_L3_MISS_RETIRED.LOCAL_DRAM_PS:sa=100003,MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_DRAM_PS:sa=100003,MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_HITM_PS:sa=100003,MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_FWD_PS:sa=100003,DTLB_LOAD_MISSES.STLB_HIT,DTLB_LOAD_MISSES.WALK_DURATION,DTLB_STORE_MISSES.STLB_HIT,DTLB_STORE_MISSES.WALK_DURATION,L1D_PEND_MISS.PENDING,L1D_PEND_MISS.REQUEST_FB_FULL:cmask=1,L2_RQSTS.RFO_HIT,LD_BLOCKS.NO_SR,LD_BLOCKS.STORE_FORWARD,LD_BLOCKS_PARTIAL.ADDRESS_ALIAS,MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HITM_PS,MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HIT_PS,MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_MISS_PS,MEM_LOAD_UOPS_RETIRED.HIT_LFB_PS,MEM_LOAD_UOPS_RETIRED.L1_HIT_PS,MEM_LOAD_UOPS_RETIRED.L1_MISS,MEM_LOAD_UOPS_RETIRED.L2_HIT_PS,MEM_UOPS_RETIRED.LOCK_LOADS_PS,MEM_UOPS_RETIRED.SPLIT_LOADS_PS,MEM_UOPS_RETIRED.SPLIT_STORES_PS,MEM_UOPS_RETIRED.STLB_MISS_LOADS_PS,MEM_UOPS_RETIRED.STLB_MISS_STORES_PS,OFFCORE_REQUESTS_BUFFER.SQ_FULL,OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DEMAND_RFO -experimental
+76 [139833621849856] INFO perfrun.sdk <> - runCmd started PID 2670283
+86 [139833621849856] INFO perfrun.perfcollector <> - SepDryRun RC = true
+86 [139833621849856] INFO perfrun.perfcollector <> - Loading SEP event configuration
+86 [139833621849856] INFO perfrun.perfcollector <> - pmu: cpu
+86 [139833621849856] INFO perfrun.perfcollector <> - group_id: 0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 3: CPU_CLK_UNHALTED.REF_XCLK
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 4: CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 19: CYCLE_ACTIVITY.STALLS_L1D_PENDING
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 5: UOPS_RETIRED.RETIRE_SLOTS
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 3: cccr: addr: 186, value: 53013c
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 4: cccr: addr: 187, value: 53023c
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 19: cccr: addr: 188, value: c530ca3
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 5: cccr: addr: 189, value: 5302c2
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 3: data: addr: c1, value: fffffffffffe795d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 4: data: addr: c2, value: fffffffffffe795d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 19: data: addr: c3, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 5: data: addr: c4, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - group_id: 1
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 6: CPU_CLK_UNHALTED.THREAD_P
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 7: CYCLE_ACTIVITY.CYCLES_NO_EXECUTE
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 35: L1D_PEND_MISS.PENDING
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 8: CYCLE_ACTIVITY.STALLS_LDM_PENDING
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 6: cccr: addr: 186, value: 53003c
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 7: cccr: addr: 187, value: 45304a3
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 35: cccr: addr: 188, value: 530148
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 8: cccr: addr: 189, value: 65306a3
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 6: data: addr: c1, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 7: data: addr: c2, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 35: data: addr: c3, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 8: data: addr: c4, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - group_id: 2
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 9: IDQ_UOPS_NOT_DELIVERED.CORE
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 10: IDQ_UOPS_NOT_DELIVERED.CYCLES_0_UOPS_DELIV.CORE
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 11: INT_MISC.RECOVERY_CYCLES
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 12: RESOURCE_STALLS.SB
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 9: cccr: addr: 186, value: 53019c
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 10: cccr: addr: 187, value: 453019c
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 11: cccr: addr: 188, value: 153030d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 12: cccr: addr: 189, value: 5308a2
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 9: data: addr: c1, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 10: data: addr: c2, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 11: data: addr: c3, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 12: data: addr: c4, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - group_id: 3
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 13: RS_EVENTS.EMPTY_CYCLES
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 14: RS_EVENTS.EMPTY_END
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 15: UOPS_EXECUTED.CORE:cmask=1
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 16: UOPS_EXECUTED.CORE:cmask=2
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 13: cccr: addr: 186, value: 53015e
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 14: cccr: addr: 187, value: 1d7015e
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 15: cccr: addr: 188, value: 15302b1
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 16: cccr: addr: 189, value: 25302b1
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 13: data: addr: c1, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 14: data: addr: c2, value: fffffffffffcf2bd
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 15: data: addr: c3, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 16: data: addr: c4, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - group_id: 4
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 17: UOPS_EXECUTED.CORE:cmask=3
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 18: UOPS_ISSUED.ANY
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 20: CYCLE_ACTIVITY.STALLS_L2_PENDING
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 21: MEM_LOAD_UOPS_RETIRED.L3_HIT_PS
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 17: cccr: addr: 186, value: 35302b1
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 18: cccr: addr: 187, value: 53010e
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 20: cccr: addr: 188, value: 55305a3
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 21: cccr: addr: 189, value: 4304d1
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffd853c0
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 17: data: addr: c1, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 18: data: addr: c2, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 20: data: addr: c3, value: ffffffffffe17b7d
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 21: data: addr: c4, value: ffffffffffff3cad
+86 [139833621849856] INFO perfrun.perfcollector <> - group_id: 5
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+86 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 22: MEM_LOAD_UOPS_RETIRED.L3_MISS_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 23: OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DATA_RD
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 24: OFFCORE_REQUESTS_OUTSTANDING.ALL_DATA_RD:cmask=6
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 25: MEM_UOPS_RETIRED.ALL_LOADS_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 22: cccr: addr: 186, value: 4320d1
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 23: cccr: addr: 187, value: 1530860
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 24: cccr: addr: 188, value: 6530860
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 25: cccr: addr: 189, value: 4381d0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 22: data: addr: c1, value: ffffffffffff3cad
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 23: data: addr: c2, value: ffffffffffe17b7d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 24: data: addr: c3, value: ffffffffffe17b7d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 25: data: addr: c4, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - group_id: 6
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 26: MEM_UOPS_RETIRED.ALL_STORES_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 27: MEM_LOAD_UOPS_L3_MISS_RETIRED.LOCAL_DRAM_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 28: MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_DRAM_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 29: MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_HITM_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 26: cccr: addr: 186, value: 4382d0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 27: cccr: addr: 187, value: 4301d3
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 28: cccr: addr: 188, value: 4304d3
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 29: cccr: addr: 189, value: 4310d3
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 26: data: addr: c1, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 27: data: addr: c2, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 28: data: addr: c3, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 29: data: addr: c4, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - group_id: 7
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 30: MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_FWD_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 31: DTLB_LOAD_MISSES.STLB_HIT
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 32: DTLB_LOAD_MISSES.WALK_DURATION
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 33: DTLB_STORE_MISSES.STLB_HIT
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 30: cccr: addr: 186, value: 4320d3
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 31: cccr: addr: 187, value: 536008
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 32: cccr: addr: 188, value: 531008
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 33: cccr: addr: 189, value: 536049
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 30: data: addr: c1, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 31: data: addr: c2, value: ffffffffffe17b7d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 32: data: addr: c3, value: ffffffffffe17b7d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 33: data: addr: c4, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - group_id: 8
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 34: DTLB_STORE_MISSES.WALK_DURATION
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 36: L1D_PEND_MISS.REQUEST_FB_FULL:cmask=1
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 37: L2_RQSTS.RFO_HIT
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 38: LD_BLOCKS.NO_SR
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 34: cccr: addr: 186, value: 531049
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 36: cccr: addr: 187, value: 1530248
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 37: cccr: addr: 188, value: 53c224
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 38: cccr: addr: 189, value: 530803
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 34: data: addr: c1, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 36: data: addr: c2, value: ffffffffffe17b7d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 37: data: addr: c3, value: fffffffffffcf2bd
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 38: data: addr: c4, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - group_id: 9
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 39: LD_BLOCKS.STORE_FORWARD
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 40: LD_BLOCKS_PARTIAL.ADDRESS_ALIAS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 41: MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HITM_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 42: MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HIT_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 39: cccr: addr: 186, value: 530203
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 40: cccr: addr: 187, value: 530107
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 41: cccr: addr: 188, value: 4304d2
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 42: cccr: addr: 189, value: 4302d2
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 39: data: addr: c1, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 40: data: addr: c2, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 41: data: addr: c3, value: ffffffffffffb1d5
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 42: data: addr: c4, value: ffffffffffffb1d5
+87 [139833621849856] INFO perfrun.perfcollector <> - group_id: 10
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 43: MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_MISS_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 44: MEM_LOAD_UOPS_RETIRED.HIT_LFB_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 45: MEM_LOAD_UOPS_RETIRED.L1_HIT_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 46: MEM_LOAD_UOPS_RETIRED.L1_MISS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 43: cccr: addr: 186, value: 4301d2
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 44: cccr: addr: 187, value: 4340d1
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 45: cccr: addr: 188, value: 4301d1
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 46: cccr: addr: 189, value: 5308d1
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 43: data: addr: c1, value: ffffffffffffb1d5
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 44: data: addr: c2, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 45: data: addr: c3, value: ffffffffffe17b7d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 46: data: addr: c4, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - group_id: 11
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 47: MEM_LOAD_UOPS_RETIRED.L2_HIT_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 48: MEM_UOPS_RETIRED.LOCK_LOADS_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 49: MEM_UOPS_RETIRED.SPLIT_LOADS_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 50: MEM_UOPS_RETIRED.SPLIT_STORES_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 47: cccr: addr: 186, value: 4302d1
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 48: cccr: addr: 187, value: 4321d0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 49: cccr: addr: 188, value: 4341d0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 50: cccr: addr: 189, value: 4342d0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 47: data: addr: c1, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 48: data: addr: c2, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 49: data: addr: c3, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 50: data: addr: c4, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - group_id: 12
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 51: MEM_UOPS_RETIRED.STLB_MISS_LOADS_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 52: MEM_UOPS_RETIRED.STLB_MISS_STORES_PS
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 53: OFFCORE_REQUESTS_BUFFER.SQ_FULL
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 54: OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DEMAND_RFO
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 51: cccr: addr: 186, value: 4311d0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 52: cccr: addr: 187, value: 4312d0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 53: cccr: addr: 188, value: 5301b2
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 54: cccr: addr: 189, value: 1530460
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 51: data: addr: c1, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 52: data: addr: c2, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 53: data: addr: c3, value: ffffffffffe17b7d
+87 [139833621849856] INFO perfrun.perfcollector <> - event_id: 54: data: addr: c4, value: ffffffffffe17b7d
+87 [139833621849856] INFO perfrun.perfcollector <> - Converting events to Perf format
+87 [139833621849856] INFO perfrun.perfcollector <> - event: 0: CPU_CLK_UNHALTED.THREAD
+87 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: ffffffff, value: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - data: addr: 30a, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+87 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: event: 3c
+87 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x3c,name='CPU_CLK_UNHALTED.THREAD'/D
+87 [139833621849856] INFO perfrun.perfcollector <> - event: 1: CPU_CLK_UNHALTED.REF_TSC
+87 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: ffffffff, value: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - data: addr: 30b, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+87 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: event: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 3
+87 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/umask=0x3,name='CPU_CLK_UNHALTED.REF_TSC'/D
+87 [139833621849856] INFO perfrun.perfcollector <> - event: 2: INST_RETIRED.ANY
+87 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: ffffffff, value: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - data: addr: 309, value: ffffffffffd853c0
+87 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+87 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: event: c0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xc0,name='INST_RETIRED.ANY'/D
+87 [139833621849856] INFO perfrun.perfcollector <> - event: 3: CPU_CLK_UNHALTED.REF_XCLK
+87 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 53013c
+87 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c1, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+87 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: event: 3c
+87 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 1
+87 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x3c,umask=0x1,name='CPU_CLK_UNHALTED.REF_XCLK'/
+87 [139833621849856] INFO perfrun.perfcollector <> - event: 4: CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE
+87 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 53023c
+87 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c2, value: fffffffffffe795d
+87 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+87 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: event: 3c
+87 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 2
+87 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x3c,umask=0x2,name='CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE'/
+87 [139833621849856] INFO perfrun.perfcollector <> - event: 5: UOPS_RETIRED.RETIRE_SLOTS
+87 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 5302c2
+87 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c4, value: ffffffffffe17b7d
+87 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+87 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: event: c2
+87 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 2
+87 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xc2,umask=0x2,name='UOPS_RETIRED.RETIRE_SLOTS'/
+87 [139833621849856] INFO perfrun.perfcollector <> - event: 6: CPU_CLK_UNHALTED.THREAD_P
+87 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 53003c
+87 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c1, value: ffffffffffe17b7d
+87 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+87 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: event: 3c
+87 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x3c,name='CPU_CLK_UNHALTED.THREAD_P'/
+87 [139833621849856] INFO perfrun.perfcollector <> - event: 7: CYCLE_ACTIVITY.CYCLES_NO_EXECUTE
+87 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 45304a3
+87 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c2, value: ffffffffffe17b7d
+87 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+87 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 4
+87 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: event: a3
+87 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+87 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 4
+87 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0x4,event=0xa3,umask=0x4,name='CYCLE_ACTIVITY.CYCLES_NO_EXECUTE'/
+87 [139833621849856] INFO perfrun.perfcollector <> - event: 8: CYCLE_ACTIVITY.STALLS_LDM_PENDING
+87 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 65306a3
+87 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c4, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 6
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: a3
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 6
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0x6,event=0xa3,umask=0x6,name='CYCLE_ACTIVITY.STALLS_LDM_PENDING'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 9: IDQ_UOPS_NOT_DELIVERED.CORE
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 53019c
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c1, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: 9c
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x9c,umask=0x1,name='IDQ_UOPS_NOT_DELIVERED.CORE'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 10: IDQ_UOPS_NOT_DELIVERED.CYCLES_0_UOPS_DELIV.CORE
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 453019c
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c2, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 4
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: 9c
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0x4,event=0x9c,umask=0x1,name='IDQ_UOPS_NOT_DELIVERED.CYCLES_0_UOPS_DELIV.CORE'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 11: INT_MISC.RECOVERY_CYCLES
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 153030d
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c3, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: d
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 3
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0x1,event=0xd,umask=0x3,name='INT_MISC.RECOVERY_CYCLES'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 12: RESOURCE_STALLS.SB
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 5308a2
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c4, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: a2
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 8
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xa2,umask=0x8,name='RESOURCE_STALLS.SB'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 13: RS_EVENTS.EMPTY_CYCLES
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 53015e
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c1, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: 5e
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x5e,umask=0x1,name='RS_EVENTS.EMPTY_CYCLES'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 14: RS_EVENTS.EMPTY_END
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 1d7015e
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c2, value: fffffffffffcf2bd
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: 5e
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0x1,edge=0x1,event=0x5e,inv=0x1,umask=0x1,name='RS_EVENTS.EMPTY_END'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 15: UOPS_EXECUTED.CORE:cmask=1
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 15302b1
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c3, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: b1
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 2
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0x1,event=0xb1,umask=0x2,name='UOPS_EXECUTED.CORE:cmask=1'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 16: UOPS_EXECUTED.CORE:cmask=2
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 25302b1
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c4, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 2
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: b1
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 2
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0x2,event=0xb1,umask=0x2,name='UOPS_EXECUTED.CORE:cmask=2'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 17: UOPS_EXECUTED.CORE:cmask=3
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 35302b1
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c1, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 3
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: b1
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 2
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0x3,event=0xb1,umask=0x2,name='UOPS_EXECUTED.CORE:cmask=3'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 18: UOPS_ISSUED.ANY
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 53010e
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c2, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: e
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xe,umask=0x1,name='UOPS_ISSUED.ANY'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 19: CYCLE_ACTIVITY.STALLS_L1D_PENDING
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 188, value: c530ca3
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c3, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: c
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: a3
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: c
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0xc,event=0xa3,umask=0xc,name='CYCLE_ACTIVITY.STALLS_L1D_PENDING'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 20: CYCLE_ACTIVITY.STALLS_L2_PENDING
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 55305a3
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c3, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 5
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: a3
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 5
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0x5,event=0xa3,umask=0x5,name='CYCLE_ACTIVITY.STALLS_L2_PENDING'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 21: MEM_LOAD_UOPS_RETIRED.L3_HIT_PS
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 4304d1
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c4, value: ffffffffffff3cad
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: d1
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 4
+88 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd1,umask=0x4,name='MEM_LOAD_UOPS_RETIRED.L3_HIT_PS'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 22: MEM_LOAD_UOPS_RETIRED.L3_MISS_PS
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 4320d1
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c1, value: ffffffffffff3cad
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: d1
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 20
+88 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd1,umask=0x20,name='MEM_LOAD_UOPS_RETIRED.L3_MISS_PS'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 23: OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DATA_RD
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 1530860
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c2, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: 60
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 8
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0x1,event=0x60,umask=0x8,name='OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DATA_RD'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 24: OFFCORE_REQUESTS_OUTSTANDING.ALL_DATA_RD:cmask=6
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 6530860
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c3, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 6
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: 60
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 8
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0x6,event=0x60,umask=0x8,name='OFFCORE_REQUESTS_OUTSTANDING.ALL_DATA_RD:cmask=6'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 25: MEM_UOPS_RETIRED.ALL_LOADS_PS
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 4381d0
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c4, value: fffffffffffe795d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: d0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 81
+88 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd0,umask=0x81,name='MEM_UOPS_RETIRED.ALL_LOADS_PS'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 26: MEM_UOPS_RETIRED.ALL_STORES_PS
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 4382d0
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c1, value: fffffffffffe795d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: d0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 82
+88 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd0,umask=0x82,name='MEM_UOPS_RETIRED.ALL_STORES_PS'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 27: MEM_LOAD_UOPS_L3_MISS_RETIRED.LOCAL_DRAM_PS
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 4301d3
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c2, value: fffffffffffe795d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: d3
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd3,umask=0x1,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.LOCAL_DRAM_PS'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 28: MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_DRAM_PS
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 4304d3
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c3, value: fffffffffffe795d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: d3
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 4
+88 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd3,umask=0x4,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_DRAM_PS'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 29: MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_HITM_PS
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 4310d3
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c4, value: fffffffffffe795d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: d3
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 10
+88 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd3,umask=0x10,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_HITM_PS'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 30: MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_FWD_PS
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 4320d3
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c1, value: fffffffffffe795d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: d3
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 20
+88 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd3,umask=0x20,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_FWD_PS'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 31: DTLB_LOAD_MISSES.STLB_HIT
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 536008
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c2, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: 8
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 60
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x8,umask=0x60,name='DTLB_LOAD_MISSES.STLB_HIT'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 32: DTLB_LOAD_MISSES.WALK_DURATION
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 531008
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c3, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: 8
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 10
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x8,umask=0x10,name='DTLB_LOAD_MISSES.WALK_DURATION'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 33: DTLB_STORE_MISSES.STLB_HIT
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 536049
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c4, value: fffffffffffe795d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: 49
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 60
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x49,umask=0x60,name='DTLB_STORE_MISSES.STLB_HIT'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 34: DTLB_STORE_MISSES.WALK_DURATION
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 531049
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c1, value: fffffffffffe795d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: 49
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 10
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x49,umask=0x10,name='DTLB_STORE_MISSES.WALK_DURATION'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 35: L1D_PEND_MISS.PENDING
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 530148
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c3, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: 48
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x48,umask=0x1,name='L1D_PEND_MISS.PENDING'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 36: L1D_PEND_MISS.REQUEST_FB_FULL:cmask=1
+88 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 1530248
+88 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c2, value: ffffffffffe17b7d
+88 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+88 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 1
+88 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: event: 48
+88 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+88 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 2
+88 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0x1,event=0x48,umask=0x2,name='L1D_PEND_MISS.REQUEST_FB_FULL:cmask=1'/
+88 [139833621849856] INFO perfrun.perfcollector <> - event: 37: L2_RQSTS.RFO_HIT
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 53c224
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c3, value: fffffffffffcf2bd
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: 24
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: c2
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x24,umask=0xc2,name='L2_RQSTS.RFO_HIT'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 38: LD_BLOCKS.NO_SR
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 530803
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c4, value: fffffffffffe795d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: 3
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 8
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x3,umask=0x8,name='LD_BLOCKS.NO_SR'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 39: LD_BLOCKS.STORE_FORWARD
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 530203
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c1, value: fffffffffffe795d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: 3
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 2
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x3,umask=0x2,name='LD_BLOCKS.STORE_FORWARD'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 40: LD_BLOCKS_PARTIAL.ADDRESS_ALIAS
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 530107
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c2, value: fffffffffffe795d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: 7
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 1
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0x7,umask=0x1,name='LD_BLOCKS_PARTIAL.ADDRESS_ALIAS'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 41: MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HITM_PS
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 4304d2
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c3, value: ffffffffffffb1d5
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: d2
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 4
+89 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd2,umask=0x4,name='MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HITM_PS'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 42: MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HIT_PS
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 4302d2
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c4, value: ffffffffffffb1d5
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: d2
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 2
+89 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd2,umask=0x2,name='MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HIT_PS'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 43: MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_MISS_PS
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 4301d2
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c1, value: ffffffffffffb1d5
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: d2
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 1
+89 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd2,umask=0x1,name='MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_MISS_PS'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 44: MEM_LOAD_UOPS_RETIRED.HIT_LFB_PS
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 4340d1
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c2, value: fffffffffffe795d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: d1
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 40
+89 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd1,umask=0x40,name='MEM_LOAD_UOPS_RETIRED.HIT_LFB_PS'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 45: MEM_LOAD_UOPS_RETIRED.L1_HIT_PS
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 4301d1
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c3, value: ffffffffffe17b7d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: d1
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 1
+89 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd1,umask=0x1,name='MEM_LOAD_UOPS_RETIRED.L1_HIT_PS'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 46: MEM_LOAD_UOPS_RETIRED.L1_MISS
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 5308d1
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c4, value: fffffffffffe795d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: d1
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 8
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd1,umask=0x8,name='MEM_LOAD_UOPS_RETIRED.L1_MISS'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 47: MEM_LOAD_UOPS_RETIRED.L2_HIT_PS
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 4302d1
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c1, value: fffffffffffe795d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: d1
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 2
+89 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd1,umask=0x2,name='MEM_LOAD_UOPS_RETIRED.L2_HIT_PS'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 48: MEM_UOPS_RETIRED.LOCK_LOADS_PS
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 4321d0
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c2, value: fffffffffffe795d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: d0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 21
+89 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd0,umask=0x21,name='MEM_UOPS_RETIRED.LOCK_LOADS_PS'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 49: MEM_UOPS_RETIRED.SPLIT_LOADS_PS
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 4341d0
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c3, value: fffffffffffe795d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: d0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 41
+89 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd0,umask=0x41,name='MEM_UOPS_RETIRED.SPLIT_LOADS_PS'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 50: MEM_UOPS_RETIRED.SPLIT_STORES_PS
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 4342d0
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c4, value: fffffffffffe795d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: d0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 42
+89 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd0,umask=0x42,name='MEM_UOPS_RETIRED.SPLIT_STORES_PS'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 51: MEM_UOPS_RETIRED.STLB_MISS_LOADS_PS
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 4311d0
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c1, value: fffffffffffe795d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: d0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 11
+89 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd0,umask=0x11,name='MEM_UOPS_RETIRED.STLB_MISS_LOADS_PS'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 52: MEM_UOPS_RETIRED.STLB_MISS_STORES_PS
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 4312d0
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c2, value: fffffffffffe795d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: d0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 12
+89 [139833621849856] INFO perfrun.perfcollector <> - precise event: event selector has no imprecise bit
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xd0,umask=0x12,name='MEM_UOPS_RETIRED.STLB_MISS_STORES_PS'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 53: OFFCORE_REQUESTS_BUFFER.SQ_FULL
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 5301b2
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c3, value: ffffffffffe17b7d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: b2
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 1
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/event=0xb2,umask=0x1,name='OFFCORE_REQUESTS_BUFFER.SQ_FULL'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: 54: OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DEMAND_RFO
+89 [139833621849856] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 1530460
+89 [139833621849856] INFO perfrun.perfcollector <> - data: addr: c4, value: ffffffffffe17b7d
+89 [139833621849856] INFO perfrun.perfcollector <> - pmu config: cpu
+89 [139833621849856] INFO perfrun.perfcollector <> - config: any: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: cmask: 1
+89 [139833621849856] INFO perfrun.perfcollector <> - config: edge: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: event: 60
+89 [139833621849856] INFO perfrun.perfcollector <> - config: inv: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: ldlat: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: pc: 0
+89 [139833621849856] INFO perfrun.perfcollector <> - config: umask: 4
+89 [139833621849856] INFO perfrun.perfcollector <> - format: cpu/cmask=0x1,event=0x60,umask=0x4,name='OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DEMAND_RFO'/
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x3c,name='CPU_CLK_UNHALTED.THREAD'/Du, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/umask=0x3,name='CPU_CLK_UNHALTED.REF_TSC'/Du, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xc0,name='INST_RETIRED.ANY'/Du, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x3c,umask=0x1,name='CPU_CLK_UNHALTED.REF_XCLK'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x3c,umask=0x2,name='CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xc2,umask=0x2,name='UOPS_RETIRED.RETIRE_SLOTS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x3c,name='CPU_CLK_UNHALTED.THREAD_P'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0x4,event=0xa3,umask=0x4,name='CYCLE_ACTIVITY.CYCLES_NO_EXECUTE'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0x6,event=0xa3,umask=0x6,name='CYCLE_ACTIVITY.STALLS_LDM_PENDING'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x9c,umask=0x1,name='IDQ_UOPS_NOT_DELIVERED.CORE'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0x4,event=0x9c,umask=0x1,name='IDQ_UOPS_NOT_DELIVERED.CYCLES_0_UOPS_DELIV.CORE'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0x1,event=0xd,umask=0x3,name='INT_MISC.RECOVERY_CYCLES'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xa2,umask=0x8,name='RESOURCE_STALLS.SB'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x5e,umask=0x1,name='RS_EVENTS.EMPTY_CYCLES'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0x1,edge=0x1,event=0x5e,inv=0x1,umask=0x1,name='RS_EVENTS.EMPTY_END'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0x1,event=0xb1,umask=0x2,name='UOPS_EXECUTED.CORE:cmask=1'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0x2,event=0xb1,umask=0x2,name='UOPS_EXECUTED.CORE:cmask=2'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0x3,event=0xb1,umask=0x2,name='UOPS_EXECUTED.CORE:cmask=3'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xe,umask=0x1,name='UOPS_ISSUED.ANY'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0xc,event=0xa3,umask=0xc,name='CYCLE_ACTIVITY.STALLS_L1D_PENDING'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0x5,event=0xa3,umask=0x5,name='CYCLE_ACTIVITY.STALLS_L2_PENDING'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd1,umask=0x4,name='MEM_LOAD_UOPS_RETIRED.L3_HIT_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd1,umask=0x20,name='MEM_LOAD_UOPS_RETIRED.L3_MISS_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0x1,event=0x60,umask=0x8,name='OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DATA_RD'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0x6,event=0x60,umask=0x8,name='OFFCORE_REQUESTS_OUTSTANDING.ALL_DATA_RD:cmask=6'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd0,umask=0x81,name='MEM_UOPS_RETIRED.ALL_LOADS_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd0,umask=0x82,name='MEM_UOPS_RETIRED.ALL_STORES_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd3,umask=0x1,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.LOCAL_DRAM_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd3,umask=0x4,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_DRAM_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd3,umask=0x10,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_HITM_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd3,umask=0x20,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_FWD_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x8,umask=0x60,name='DTLB_LOAD_MISSES.STLB_HIT'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x8,umask=0x10,name='DTLB_LOAD_MISSES.WALK_DURATION'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x49,umask=0x60,name='DTLB_STORE_MISSES.STLB_HIT'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x49,umask=0x10,name='DTLB_STORE_MISSES.WALK_DURATION'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x48,umask=0x1,name='L1D_PEND_MISS.PENDING'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0x1,event=0x48,umask=0x2,name='L1D_PEND_MISS.REQUEST_FB_FULL:cmask=1'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x24,umask=0xc2,name='L2_RQSTS.RFO_HIT'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x3,umask=0x8,name='LD_BLOCKS.NO_SR'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x3,umask=0x2,name='LD_BLOCKS.STORE_FORWARD'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0x7,umask=0x1,name='LD_BLOCKS_PARTIAL.ADDRESS_ALIAS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd2,umask=0x4,name='MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HITM_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd2,umask=0x2,name='MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HIT_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd2,umask=0x1,name='MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_MISS_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd1,umask=0x40,name='MEM_LOAD_UOPS_RETIRED.HIT_LFB_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd1,umask=0x1,name='MEM_LOAD_UOPS_RETIRED.L1_HIT_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd1,umask=0x8,name='MEM_LOAD_UOPS_RETIRED.L1_MISS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd1,umask=0x2,name='MEM_LOAD_UOPS_RETIRED.L2_HIT_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd0,umask=0x21,name='MEM_UOPS_RETIRED.LOCK_LOADS_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd0,umask=0x41,name='MEM_UOPS_RETIRED.SPLIT_LOADS_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd0,umask=0x42,name='MEM_UOPS_RETIRED.SPLIT_STORES_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd0,umask=0x11,name='MEM_UOPS_RETIRED.STLB_MISS_LOADS_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xd0,umask=0x12,name='MEM_UOPS_RETIRED.STLB_MISS_STORES_PS'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/event=0xb2,umask=0x1,name='OFFCORE_REQUESTS_BUFFER.SQ_FULL'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - event: cpu/cmask=0x1,event=0x60,umask=0x4,name='OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DEMAND_RFO'/u, added for counting
+89 [139833621849856] INFO perfrun.perfcollector <> - attaching to pid: 4294967295, m_mode: 10, mode: 3
+89 [139833504065280] INFO perfrun.perfcollector <> - Perf stat trace pipe capacity: read = 1048576, write = 1048576
+90 [139833504065280] INFO perfrun.sdk <> - runCmd: /opt/intel/oneapi/vtune/2024.2/bin64/amplxe-perf stat -v --log-fd 15 --scale -x ; -e cpu/event=0x3c,name='CPU_CLK_UNHALTED.THREAD'/Du,cpu/umask=0x3,name='CPU_CLK_UNHALTED.REF_TSC'/Du,cpu/event=0xc0,name='INST_RETIRED.ANY'/Du,cpu/event=0x3c,umask=0x1,name='CPU_CLK_UNHALTED.REF_XCLK'/u,cpu/event=0x3c,umask=0x2,name='CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE'/u,cpu/event=0xc2,umask=0x2,name='UOPS_RETIRED.RETIRE_SLOTS'/u,cpu/event=0x3c,name='CPU_CLK_UNHALTED.THREAD_P'/u,cpu/cmask=0x4,event=0xa3,umask=0x4,name='CYCLE_ACTIVITY.CYCLES_NO_EXECUTE'/u,cpu/cmask=0x6,event=0xa3,umask=0x6,name='CYCLE_ACTIVITY.STALLS_LDM_PENDING'/u,cpu/event=0x9c,umask=0x1,name='IDQ_UOPS_NOT_DELIVERED.CORE'/u,cpu/cmask=0x4,event=0x9c,umask=0x1,name='IDQ_UOPS_NOT_DELIVERED.CYCLES_0_UOPS_DELIV.CORE'/u,cpu/cmask=0x1,event=0xd,umask=0x3,name='INT_MISC.RECOVERY_CYCLES'/u,cpu/event=0xa2,umask=0x8,name='RESOURCE_STALLS.SB'/u,cpu/event=0x5e,umask=0x1,name='RS_EVENTS.EMPTY_CYCLES'/u,cpu/cmask=0x1,edge=0x1,event=0x5e,inv=0x1,umask=0x1,name='RS_EVENTS.EMPTY_END'/u,cpu/cmask=0x1,event=0xb1,umask=0x2,name='UOPS_EXECUTED.CORE:cmask=1'/u,cpu/cmask=0x2,event=0xb1,umask=0x2,name='UOPS_EXECUTED.CORE:cmask=2'/u,cpu/cmask=0x3,event=0xb1,umask=0x2,name='UOPS_EXECUTED.CORE:cmask=3'/u,cpu/event=0xe,umask=0x1,name='UOPS_ISSUED.ANY'/u,cpu/cmask=0xc,event=0xa3,umask=0xc,name='CYCLE_ACTIVITY.STALLS_L1D_PENDING'/u,cpu/cmask=0x5,event=0xa3,umask=0x5,name='CYCLE_ACTIVITY.STALLS_L2_PENDING'/u,cpu/event=0xd1,umask=0x4,name='MEM_LOAD_UOPS_RETIRED.L3_HIT_PS'/u,cpu/event=0xd1,umask=0x20,name='MEM_LOAD_UOPS_RETIRED.L3_MISS_PS'/u,cpu/cmask=0x1,event=0x60,umask=0x8,name='OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DATA_RD'/u,cpu/cmask=0x6,event=0x60,umask=0x8,name='OFFCORE_REQUESTS_OUTSTANDING.ALL_DATA_RD:cmask=6'/u,cpu/event=0xd0,umask=0x81,name='MEM_UOPS_RETIRED.ALL_LOADS_PS'/u,cpu/event=0xd0,umask=0x82,name='MEM_UOPS_RETIRED.ALL_STORES_PS'/u,cpu/event=0xd3,umask=0x1,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.LOCAL_DRAM_PS'/u,cpu/event=0xd3,umask=0x4,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_DRAM_PS'/u,cpu/event=0xd3,umask=0x10,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_HITM_PS'/u,cpu/event=0xd3,umask=0x20,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_FWD_PS'/u,cpu/event=0x8,umask=0x60,name='DTLB_LOAD_MISSES.STLB_HIT'/u,cpu/event=0x8,umask=0x10,name='DTLB_LOAD_MISSES.WALK_DURATION'/u,cpu/event=0x49,umask=0x60,name='DTLB_STORE_MISSES.STLB_HIT'/u,cpu/event=0x49,umask=0x10,name='DTLB_STORE_MISSES.WALK_DURATION'/u,cpu/event=0x48,umask=0x1,name='L1D_PEND_MISS.PENDING'/u,cpu/cmask=0x1,event=0x48,umask=0x2,name='L1D_PEND_MISS.REQUEST_FB_FULL:cmask=1'/u,cpu/event=0x24,umask=0xc2,name='L2_RQSTS.RFO_HIT'/u,cpu/event=0x3,umask=0x8,name='LD_BLOCKS.NO_SR'/u,cpu/event=0x3,umask=0x2,name='LD_BLOCKS.STORE_FORWARD'/u,cpu/event=0x7,umask=0x1,name='LD_BLOCKS_PARTIAL.ADDRESS_ALIAS'/u,cpu/event=0xd2,umask=0x4,name='MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HITM_PS'/u,cpu/event=0xd2,umask=0x2,name='MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HIT_PS'/u,cpu/event=0xd2,umask=0x1,name='MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_MISS_PS'/u,cpu/event=0xd1,umask=0x40,name='MEM_LOAD_UOPS_RETIRED.HIT_LFB_PS'/u,cpu/event=0xd1,umask=0x1,name='MEM_LOAD_UOPS_RETIRED.L1_HIT_PS'/u,cpu/event=0xd1,umask=0x8,name='MEM_LOAD_UOPS_RETIRED.L1_MISS'/u,cpu/event=0xd1,umask=0x2,name='MEM_LOAD_UOPS_RETIRED.L2_HIT_PS'/u,cpu/event=0xd0,umask=0x21,name='MEM_UOPS_RETIRED.LOCK_LOADS_PS'/u,cpu/event=0xd0,umask=0x41,name='MEM_UOPS_RETIRED.SPLIT_LOADS_PS'/u,cpu/event=0xd0,umask=0x42,name='MEM_UOPS_RETIRED.SPLIT_STORES_PS'/u,cpu/event=0xd0,umask=0x11,name='MEM_UOPS_RETIRED.STLB_MISS_LOADS_PS'/u,cpu/event=0xd0,umask=0x12,name='MEM_UOPS_RETIRED.STLB_MISS_STORES_PS'/u,cpu/event=0xb2,umask=0x1,name='OFFCORE_REQUESTS_BUFFER.SQ_FULL'/u,cpu/cmask=0x1,event=0x60,umask=0x4,name='OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DEMAND_RFO'/u /opt/intel/oneapi/vtune/2024.2/bin64/amplxe-perf-sync dryrun sys
+91 [139833504065280] INFO perfrun.sdk <> - runCmd started PID 2670286
+153 [139833504065280] INFO perfrun.perfcollector <> - Monitor: runCmd RC = true
+154 [139833621849856] INFO perfrun.launcher <> - plugin [aoclprofile] was disabled because it doesn't support the given collection type.
+154 [139833621849856] INFO perfrun.tpss <> - initialize tpss controller
+154 [139833621849856] INFO perfrun.launcher <> - plugin [tpss] was disabled because it doesn't support the given collection type.
+154 [139833621849856] INFO perfrun.launcher <> - plugin [media] was disabled because it doesn't support the given collection type.
+154 [139833621849856] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+154 [139833621849856] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+154 [139833621849856] INFO perfrun.launcher <> - plugin [parallelfs] was disabled because it doesn't support the given collection type.
+154 [139833621849856] INFO perfrun.launcher <> - plugin [power] was disabled because it doesn't support the given collection type.
+154 [139833621849856] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+154 [139833621849856] INFO perfrun.launcher <> - plugin [ipmwatch] was disabled because it doesn't support the given collection type.
+154 [139833621849856] INFO perfrun.launcher <> - plugin [os_counters] was disabled because it doesn't support the given collection type.
+154 [139833621849856] INFO perfrun.launcher <> - plugin [l0_metrics] was disabled because it doesn't support the given collection type.
+154 [139833749072768] INFO perfrun.launcher <> - set environment variable: INTEL_MRTE_DATA_DIR = /tmp/amplxe-tmp-andrei.miga/amplxe-res-2670279-8372650246796353/data.0
+154 [139833749072768] INFO perfrun.launcher <> - set environment variable: INTEL_MRTE_HOST_NAME = haswell-wn40.grid.pub.ro
+154 [139833749072768] INFO perfrun.launcher <> - set environment variable: JAVA_TOOL_OPTIONS = -agentlib:amplxe_samplingmrte_javaprof_1.0 -Dsun.boot.library.path=/opt/intel/oneapi/vtune/2024.2/lib32/runtime:/opt/intel/oneapi/vtune/2024.2/lib64/runtime
+154 [139833749072768] INFO perfrun.launcher <> - set environment variable: LD_LIBRARY_PATH = /opt/intel/oneapi/vtune/2024.2/lib32/runtime:/opt/intel/oneapi/vtune/2024.2/lib64/runtime
+154 [139833749072768] INFO perfrun.launcher <> - set environment variable: CORECLR_ENABLE_PROFILING = 1
+154 [139833749072768] INFO perfrun.launcher <> - set environment variable: CORECLR_PROFILER = {AA5E4821-E3B1-479c-B7FF-5AD047D22CED}
+154 [139833749072768] INFO perfrun.launcher <> - set environment variable: CORECLR_PROFILER_PATH = /opt/intel/oneapi/vtune/2024.2/lib64/libamplxe_samplingmrte_clrprof_1.0.so
+154 [139833749072768] INFO perfrun.launcher <> - set environment variable: INTEL_MRTE_PROFILER_MODE = mixed
+154 [139833749072768] INFO perfrun.launcher <> - RpcServer: run RPC server to handle requests
+155 [139833749072768] INFO perfrun.launcher <> - Launcher: command line to start before modification = ./serial_version
+155 [139833749072768] INFO perfrun.launcher <> - Launcher: command line to start after modification = ./serial_version
+155 [139833749072768] INFO perfrun.launcher <> - ProcessCreator object was created
+155 [139833749072768] INFO perfrun.launcher <> - Launcher: the process was started in suspend mode
+158 [139833621849856] WARN perfrun.system <> - Could not do anything with /sys/kernel/debug/kvm: boost::filesystem::status: Permission denied [system:13]: "/sys/kernel/debug/kvm", at file: vcs/perfrun1/plugins/system/src/trace_writer.cpp:787
+158 [139833621849856] WARN perfrun.system <> - Folder "/var/run/libvirt/qemu/"doesn't exist, at file: vcs/perfrun1/plugins/system/src/trace_writer.cpp:800
+158 [139833621849856] INFO perfrun.perfcollector <> - attaching to pid: 2670289, m_mode: 10, mode: 11
+158 [139833487279872] INFO perfrun.perfcollector <> - Perf stat trace pipe capacity: read = 1048576, write = 1048576
+159 [139833487279872] INFO perfrun.sdk <> - runCmd: /opt/intel/oneapi/vtune/2024.2/bin64/amplxe-perf stat -v --log-fd 24 --control=fd:25,28 --scale -x ; -p 2670289 -e cpu/event=0x3c,name='CPU_CLK_UNHALTED.THREAD'/Du,cpu/umask=0x3,name='CPU_CLK_UNHALTED.REF_TSC'/Du,cpu/event=0xc0,name='INST_RETIRED.ANY'/Du,cpu/event=0x3c,umask=0x1,name='CPU_CLK_UNHALTED.REF_XCLK'/u,cpu/event=0x3c,umask=0x2,name='CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE'/u,cpu/event=0xc2,umask=0x2,name='UOPS_RETIRED.RETIRE_SLOTS'/u,cpu/event=0x3c,name='CPU_CLK_UNHALTED.THREAD_P'/u,cpu/cmask=0x4,event=0xa3,umask=0x4,name='CYCLE_ACTIVITY.CYCLES_NO_EXECUTE'/u,cpu/cmask=0x6,event=0xa3,umask=0x6,name='CYCLE_ACTIVITY.STALLS_LDM_PENDING'/u,cpu/event=0x9c,umask=0x1,name='IDQ_UOPS_NOT_DELIVERED.CORE'/u,cpu/cmask=0x4,event=0x9c,umask=0x1,name='IDQ_UOPS_NOT_DELIVERED.CYCLES_0_UOPS_DELIV.CORE'/u,cpu/cmask=0x1,event=0xd,umask=0x3,name='INT_MISC.RECOVERY_CYCLES'/u,cpu/event=0xa2,umask=0x8,name='RESOURCE_STALLS.SB'/u,cpu/event=0x5e,umask=0x1,name='RS_EVENTS.EMPTY_CYCLES'/u,cpu/cmask=0x1,edge=0x1,event=0x5e,inv=0x1,umask=0x1,name='RS_EVENTS.EMPTY_END'/u,cpu/cmask=0x1,event=0xb1,umask=0x2,name='UOPS_EXECUTED.CORE:cmask=1'/u,cpu/cmask=0x2,event=0xb1,umask=0x2,name='UOPS_EXECUTED.CORE:cmask=2'/u,cpu/cmask=0x3,event=0xb1,umask=0x2,name='UOPS_EXECUTED.CORE:cmask=3'/u,cpu/event=0xe,umask=0x1,name='UOPS_ISSUED.ANY'/u,cpu/cmask=0xc,event=0xa3,umask=0xc,name='CYCLE_ACTIVITY.STALLS_L1D_PENDING'/u,cpu/cmask=0x5,event=0xa3,umask=0x5,name='CYCLE_ACTIVITY.STALLS_L2_PENDING'/u,cpu/event=0xd1,umask=0x4,name='MEM_LOAD_UOPS_RETIRED.L3_HIT_PS'/u,cpu/event=0xd1,umask=0x20,name='MEM_LOAD_UOPS_RETIRED.L3_MISS_PS'/u,cpu/cmask=0x1,event=0x60,umask=0x8,name='OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DATA_RD'/u,cpu/cmask=0x6,event=0x60,umask=0x8,name='OFFCORE_REQUESTS_OUTSTANDING.ALL_DATA_RD:cmask=6'/u,cpu/event=0xd0,umask=0x81,name='MEM_UOPS_RETIRED.ALL_LOADS_PS'/u,cpu/event=0xd0,umask=0x82,name='MEM_UOPS_RETIRED.ALL_STORES_PS'/u,cpu/event=0xd3,umask=0x1,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.LOCAL_DRAM_PS'/u,cpu/event=0xd3,umask=0x4,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_DRAM_PS'/u,cpu/event=0xd3,umask=0x10,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_HITM_PS'/u,cpu/event=0xd3,umask=0x20,name='MEM_LOAD_UOPS_L3_MISS_RETIRED.REMOTE_FWD_PS'/u,cpu/event=0x8,umask=0x60,name='DTLB_LOAD_MISSES.STLB_HIT'/u,cpu/event=0x8,umask=0x10,name='DTLB_LOAD_MISSES.WALK_DURATION'/u,cpu/event=0x49,umask=0x60,name='DTLB_STORE_MISSES.STLB_HIT'/u,cpu/event=0x49,umask=0x10,name='DTLB_STORE_MISSES.WALK_DURATION'/u,cpu/event=0x48,umask=0x1,name='L1D_PEND_MISS.PENDING'/u,cpu/cmask=0x1,event=0x48,umask=0x2,name='L1D_PEND_MISS.REQUEST_FB_FULL:cmask=1'/u,cpu/event=0x24,umask=0xc2,name='L2_RQSTS.RFO_HIT'/u,cpu/event=0x3,umask=0x8,name='LD_BLOCKS.NO_SR'/u,cpu/event=0x3,umask=0x2,name='LD_BLOCKS.STORE_FORWARD'/u,cpu/event=0x7,umask=0x1,name='LD_BLOCKS_PARTIAL.ADDRESS_ALIAS'/u,cpu/event=0xd2,umask=0x4,name='MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HITM_PS'/u,cpu/event=0xd2,umask=0x2,name='MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_HIT_PS'/u,cpu/event=0xd2,umask=0x1,name='MEM_LOAD_UOPS_L3_HIT_RETIRED.XSNP_MISS_PS'/u,cpu/event=0xd1,umask=0x40,name='MEM_LOAD_UOPS_RETIRED.HIT_LFB_PS'/u,cpu/event=0xd1,umask=0x1,name='MEM_LOAD_UOPS_RETIRED.L1_HIT_PS'/u,cpu/event=0xd1,umask=0x8,name='MEM_LOAD_UOPS_RETIRED.L1_MISS'/u,cpu/event=0xd1,umask=0x2,name='MEM_LOAD_UOPS_RETIRED.L2_HIT_PS'/u,cpu/event=0xd0,umask=0x21,name='MEM_UOPS_RETIRED.LOCK_LOADS_PS'/u,cpu/event=0xd0,umask=0x41,name='MEM_UOPS_RETIRED.SPLIT_LOADS_PS'/u,cpu/event=0xd0,umask=0x42,name='MEM_UOPS_RETIRED.SPLIT_STORES_PS'/u,cpu/event=0xd0,umask=0x11,name='MEM_UOPS_RETIRED.STLB_MISS_LOADS_PS'/u,cpu/event=0xd0,umask=0x12,name='MEM_UOPS_RETIRED.STLB_MISS_STORES_PS'/u,cpu/event=0xb2,umask=0x1,name='OFFCORE_REQUESTS_BUFFER.SQ_FULL'/u,cpu/cmask=0x1,event=0x60,umask=0x4,name='OFFCORE_REQUESTS_OUTSTANDING.CYCLES_WITH_DEMAND_RFO'/u /opt/intel/oneapi/vtune/2024.2/bin64/amplxe-perf-sync sync sys
+160 [139833487279872] INFO perfrun.sdk <> - runCmd started PID 2670292
+195 [139833749072768] INFO perfrun.launcher <> - Launcher: all plugins were started
+195 [139833749072768] INFO perfrun.launcher <> - DirectoryMonitor object was created
+195 [139833749072768] INFO perfrun.launcher <> - DirectoryMonitor: a callback was added
+195 [139833749072768] INFO perfrun.launcher <> - DirectoryMonitor was started with pingTime = 1000
+195 [139833749072768] INFO perfrun.launcher <> - DeadlineTimer is going to be constructed
+196 [139833749072768] INFO perfrun.launcher <> - DeadlineTimer: a callback was added
+349 [139833749072768] INFO perfrun.launcher <> - Launcher: resume the profiled application and  wait its termination or stop command
+28717 [139833749072768] INFO perfrun.launcher <> - Launcher: the profiled application was terminated  with exit code = 0
+28721 [139833487279872] INFO perfrun.perfcollector <> - Monitor: runCmd RC = true
+28721 [139833621849856] INFO perfrun.perfcollector <> - Monitor: state = 3, error = 1
+28721 [139833621849856] INFO perfrun.sdk <> - De-allocating TMU: /tmp/amplxe-tmp-andrei.miga/amplxe-res-2670279-8372650246796353/data.0/systemcollector-2670279-haswell-wn40.grid.pub.ro.sc
+28721 [139833621849856] INFO perfrun.system <> - closed the system trace file: /tmp/amplxe-tmp-andrei.miga/amplxe-res-2670279-8372650246796353/data.0/systemcollector-2670279-haswell-wn40.grid.pub.ro.sc
+28721 [139833749072768] INFO perfrun.launcher <> - Launcher: all plugins were stopped.
+28721 [139833749072768] INFO perfrun.launcher <> - DeadlineTimer is going to be destroyed
+28721 [139833749072768] INFO perfrun.launcher <> - DeadlineTimer was destroyed
+28721 [139833749072768] INFO perfrun.launcher <> - DirectoryMonitor object was destroyed
+28721 [139833749072768] WARN perfrun.launcher <> - Stop command is ignored because it is received when collection is already stopped, at file: vcs/perfrun1/launcher/src/command_handler.cpp:226
+28725 [139833749072768] ERROR perfrun.launcher <> - archive directory doesn't exist (/tmp/amplxe-tmp-andrei.miga/amplxe-res-2670279-8372650246796353/archive), at file: vcs/perfrun1/launcher/src/result_directory.cpp:321
+28727 [139833749072768] INFO perfrun.launcher <> - Application exit code: 0
+28727 [139833749072768] INFO perfrun.launcher <> - Exit code: 0
